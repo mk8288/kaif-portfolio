@@ -26,7 +26,7 @@ export default function Hero() {
             transition={{ duration: 0.4, delay: 0.15 }}
           >
             <span className="dot" />
-            Open to Opportunities · Imperial College London '27
+            Imperial College London · MSc '27
           </motion.div>
 
           <motion.h1
@@ -50,8 +50,6 @@ export default function Hero() {
           >
             Studying MSc Security & Resilience at <span className="accent">Imperial College London</span>.
             I build Python applications, create CTF challenges and deploy cloud-hosted competition infrastructure.
-            Seeking graduate roles in software engineering and cybersecurity,
-            including offensive security and red teaming.
           </motion.p>
 
           <motion.div

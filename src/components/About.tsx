@@ -63,9 +63,8 @@ export default function About() {
       <div className="about-grid">
         <div className="about-text">
           <p>
-            I'm Mohammad Kaif, an MSc student seeking graduate roles in software engineering
-            and cybersecurity, with experience in Python and Flask applications, CTF development and cloud
-            infrastructure. I graduated with a B.Tech in Computer Science (Cloud Computing) from
+            My projects include Flask applications for lunar image processing and security workflow
+            simulation. I graduated with a B.Tech in Computer Science (Cloud Computing) from
             SRM Institute of Science and Technology with a CGPA of 9.04/10.
           </p>
           <p>
